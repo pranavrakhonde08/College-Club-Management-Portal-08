@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>College Club Management Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside id="sb" aria-label="Main navigation"><div class="sbh" id="sbh"></div><nav id="nav"></nav></aside>
+<div id="scrim" data-act="menu"></div>
+<div id="cbar"></div>
+<header>
+  <button class="round" data-act="menu" aria-label="Toggle menu">Menu</button><div id="sec"></div><div id="ticker"></div> <button class="round" data-act="settings" aria-label="Settings">Settings</button>
+  <button class="round" data-act="bell" aria-label="Notifications">Alerts</button>
+  <button class="round" data-act="auth" id="auth" aria-label="Log in or out"></button>
+</header>
+<main id="main"></main>
+<footer id="ft"></footer>
+<div id="bnav"></div>
+<dialog id="dlg">
+  <form id="frm">
+    <h2 id="dt"></h2><div id="df"></div>
+    <div class="row"><button class="btn" id="ds">Save</button><button type="button" class="btn ghost" data-act="close">Cancel</button></div>
+  </form>
+</dialog>
+<dialog id="info"><h2 id="it"></h2><div id="ib"></div><div class="row"><button class="btn ghost" data-act="infoclose">Close</button></div></dialog>
+<dialog id="cert">
+  <canvas id="cv" width="1600" height="1130"></canvas>
+  <div class="row"><button class="btn" data-act="certsave">Download PNG</button><button class="btn ghost" data-act="certclose">Close</button></div>
+</dialog>
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
